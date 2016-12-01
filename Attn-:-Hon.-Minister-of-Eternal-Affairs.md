@@ -1,6 +1,6 @@
 Sub: Request for embassy intervention and help to recover my travel documents and safe exit from the Saudi Arabia.
 
-Honarable Madam,
+Honorable Madam,
 
 This is to seek help regarding a serious situation that arise due to the sudden demise of my father-in-law Mr. Suresh Babu under a suspicious situation. I suspect that my life is also under threat from the same people responsible for my father-in-laws death. Hence this request.
 
